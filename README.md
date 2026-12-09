@@ -1,4 +1,12 @@
 # Orka Desktop
+
+> [!IMPORTANT]
+> **Orka Desktop is end of life.**
+>
+> Thank you for using Orka Desktop and sharing feedback with us. Based on how we have seen it used in your workflows, and how we have progressed the architecture of the Orka product with our new 4.0 release, we have decided to end active support for the Orka Desktop package and move active users to Orka Engine, a more modern tool that will allow you to continue locally building and testing images.
+>
+> To build and test images locally going forward, see [Orka Engine](https://docs.macstadium.com/orka/orka-engine/orka-engine-30).
+
 Orka Desktop is your ultimate tool for seamless macOS virtualization. Designed for iOS/macOS developers, testers, and support engineers, IT Admins, and DevOps engineers, Orka Desktop makes it easy to create, manage, and share virtual machines both locally and via the cloud.
 
 ## Key Features of Orka Desktop
